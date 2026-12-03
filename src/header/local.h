@@ -867,6 +867,8 @@ void WriteLevel(const char *filename);
 void ReadGame(const char *filename);
 void WriteGame(const char *filename, qboolean autosave);
 void SpawnEntities(const char *mapname, char *entities, const char *spawnpoint);
+void G_ClearHitMarkers(void);
+void G_SendHitMarker(edict_t *ent);
 
 /* ============================================================================ */
 
